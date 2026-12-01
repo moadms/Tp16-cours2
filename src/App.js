@@ -25,9 +25,35 @@ function App() {
                 React + Apollo Client (TP 16) connecté à Spring Boot GraphQL (TP 15)
               </p>
             </div>
-            <div className="flex items-center gap-2 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full text-xs font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Proxy : /graphql ➔ localhost:8082</span>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="flex items-center gap-2 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full text-xs font-medium">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Port : 8082 (/graphql)</span>
+              </div>
+              <a
+                href="http://localhost:8082/graphiql"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-pink-500 hover:bg-pink-600 text-white shadow-sm transition"
+              >
+                ▶ GraphiQL (:8082)
+              </a>
+              <a
+                href="http://localhost:8082/swagger-ui.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500 hover:bg-emerald-600 text-white shadow-sm transition"
+              >
+                📘 Swagger (:8082)
+              </a>
+              <a
+                href="http://localhost:8082/h2-console"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-sky-500 hover:bg-sky-600 text-white shadow-sm transition"
+              >
+                🗄️ H2 Console
+              </a>
             </div>
           </div>
         </header>
